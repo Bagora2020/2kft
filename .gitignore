@@ -1,0 +1,22 @@
+# Fichiers temporaires
+*.tmp
+*.log
+*.swp
+*~
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editeurs
+.vscode/
+.idea/
+*.sublime-*
+
+# Serveurs locaux
+serve.ps1
+*.pid
+
+# Fichiers temporaires Windows
+~$*

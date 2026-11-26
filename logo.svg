@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180">
+  <rect width="400" height="180" fill="#ffffff"/>
+
+  <!-- 2KFT -->
+  <text x="200" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="72" fill="#d90429" letter-spacing="4">
+    2KFT
+  </text>
+
+  <!-- Feuille dans le K -->
+  <path d="M160 35 Q175 20 185 35 Q175 50 160 35" fill="#2f7d4f" opacity="0.9"/>
+  <path d="M185 35 Q195 25 200 35 Q195 45 185 35" fill="#4c8a3f"/>
+
+  <!-- KEUR KHADY -->
+  <text x="200" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#d90429" letter-spacing="3">
+    KEUR KHADY
+  </text>
+
+  <!-- Lignes de chaque côté de FOODS TRADING -->
+  <line x1="50" y1="128" x2="130" y2="128" stroke="#d90429" stroke-width="1.5"/>
+  <line x1="270" y1="128" x2="350" y2="128" stroke="#d90429" stroke-width="1.5"/>
+
+  <!-- FOODS TRADING -->
+  <text x="200" y="133" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="12" fill="#d90429" letter-spacing="2">
+    FOODS TRADING
+  </text>
+</svg>
